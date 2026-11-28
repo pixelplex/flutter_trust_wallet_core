@@ -5,10 +5,6 @@ class EthereumAbiFunction {
 
   Pointer<Void> get pointer => _pointer;
 
-  EthereumAbiFunction._(Pointer<Void> pointer) {
-    _pointer = pointer;
-  }
-
   EthereumAbiFunction.createWithString(String name) {
     _pointer = TWEthereumAbiFunctionImpl.createWithString(name);
     if (_pointer.hashCode == 0) {

@@ -10,10 +10,6 @@ class BitcoinScript {
     }
   }
 
-  BitcoinScript._(Pointer<Void> pointer) {
-    _pointer = pointer;
-  }
-
   BitcoinScript.createWithData(Uint8List bytes) {
     _pointer = TWBitcoinScriptImpl.createWithData(bytes);
     if (_pointer.hashCode == 0) {

@@ -1,5 +1,3 @@
-import 'dart:typed_data';
-
 import 'package:convert/convert.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_trust_wallet_core/flutter_trust_wallet_core.dart';
@@ -30,9 +28,6 @@ class _EthereumExampleState extends BaseExampleState<EthereumExample> {
     logger.d("seed = ${hex.encode(widget.wallet.seed())}");
     final a = StoredKey.importPrivateKey(widget.wallet.getKeyForCoin(60).data(), "", "123", 60);
     logger.d("keystore a = ${a?.exportJson()}");
-
-    final publicKey = widget.wallet.getKeyForCoin(60).getPublicKeySecp256k1(false);
-    final anyAddress = AnyAddress.createWithPublicKey(publicKey, 60);
 
     // logger.d("1 = ${AnyAddress.isValid("0xfaC5482fffe86d33c3b8ADB24F839F5e60aF99d4", DartTWCoinType.TWCoinTypeEthereum)}");
     // logger.d("2 = ${AnyAddress.isValid("0xfaC5482fffe86d33c3b8ADB24F839F5e60af99d4", DartTWCoinType.TWCoinTypeEthereum)}");

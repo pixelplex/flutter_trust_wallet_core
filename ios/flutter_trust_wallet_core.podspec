@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'flutter_trust_wallet_core'
-  s.version          = '0.0.1'
+  s.version          = '0.2.0'
   s.summary          = 'A Flutter plugin for trust wallet core'
   s.description      = <<-DESC
 A Flutter plugin for trust wallet core
@@ -13,14 +13,14 @@ A Flutter plugin for trust wallet core
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_trust_wallet_core/Sources/flutter_trust_wallet_core/**/*.swift'
   s.dependency 'Flutter'
-  s.platform = :ios, '8.0'
+  s.platform = :ios, '15.0'
 
   # Flutter.framework does not contain a i386 slice.
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }
   s.swift_version = '5.0'
 
   # trust wallet core
-  s.vendored_frameworks = 'Frameworks/*.xcframework'
+  s.vendored_frameworks = 'flutter_trust_wallet_core/Frameworks/*.xcframework'
 end

@@ -1,11 +1,7 @@
 import './core_imports.dart';
 
 class EhereumAbiValue {
-  late Pointer<Void> _pointer;
-
-  EhereumAbiValue._(Pointer<Void> pointer) {
-    _pointer = pointer;
-  }
+  EhereumAbiValue._();
 
   static Uint8List encodeBool(int value) {
     return TWEthereumAbiValueImpl.encodeBool(value);

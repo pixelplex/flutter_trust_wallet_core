@@ -1,11 +1,7 @@
 import './core_imports.dart';
 
 class CoinTypeConfiguration {
-  late Pointer<Void> _pointer;
-
-  CoinTypeConfiguration._(Pointer<Void> pointer) {
-    _pointer = pointer;
-  }
+  CoinTypeConfiguration._();
 
   static String getSymbol(int type) {
     return TWCoinTypeConfigurationImpl.getSymbol(type);
