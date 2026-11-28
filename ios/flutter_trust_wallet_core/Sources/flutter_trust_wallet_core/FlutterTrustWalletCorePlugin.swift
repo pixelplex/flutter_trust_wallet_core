@@ -1,10 +1,10 @@
 import Flutter
 import UIKit
 
-public class SwiftFlutterTrustWalletCorePlugin: NSObject, FlutterPlugin {
+public class FlutterTrustWalletCorePlugin: NSObject, FlutterPlugin {
   public static func register(with registrar: FlutterPluginRegistrar) {
     let channel = FlutterMethodChannel(name: "flutter_trust_wallet_core", binaryMessenger: registrar.messenger())
-    let instance = SwiftFlutterTrustWalletCorePlugin()
+    let instance = FlutterTrustWalletCorePlugin()
     registrar.addMethodCallDelegate(instance, channel: channel)
   }
 

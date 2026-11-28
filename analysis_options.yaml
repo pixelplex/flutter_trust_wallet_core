@@ -8,9 +8,22 @@ linter:
     always_use_package_imports: false
     prefer_relative_imports: true
 
+    # FFI wrappers intentionally mirror the Trust Wallet Core C API naming
+    # (e.g. TWCoinType.TWCoinTypeBitcoin), which is part of the public API.
+    non_constant_identifier_names: false
+    camel_case_types: false
+    constant_identifier_names: false
+    no_leading_underscores_for_local_identifiers: false
+    avoid_classes_with_only_static_members: false
+    # Formatting-only rule; enabling it would touch most of lib/.
+    require_trailing_commas: false
+
 analyzer:
   exclude:
     - '*/generated/**'
     - '**/*.g.dart'
     - '*/example/**'
     - '*/protobuf/**'
+    - build/**
+    - android/**
+    - ios/**

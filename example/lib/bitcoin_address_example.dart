@@ -30,7 +30,6 @@ class _BitcoinAddressExampleState extends BaseExampleState<BitcoinAddressExample
     final segwitAddressTestnet = SegwitAddress.createWithPublicKey(HRP.BitcoinTestnet, publicKey2);
     logger.d(segwitAddress.description());
     logger.d(segwitAddressTestnet.description());
-    final address2 = AnyAddress.createWithPublicKey(publicKey2, 0);
 
     final pubKeyHash = Hash.hashSHA256RIPEMD(publicKey2.data());
     final bitcoinScript = BitcoinScript.buildPayToWitnessPubkeyHash(pubKeyHash);
